@@ -21,7 +21,7 @@ Every experiment page has the same headings, in this order:
 
 | heading | what it holds |
 |---|---|
-| (top table) | status, dates, host, package build, driver and analysis scripts, data files |
+| (top table) | status, package build, driver and analysis scripts, data files |
 | Question | why the experiment was run, and which earlier result led to it |
 | Design | what was simulated or fitted, with a parameter table |
 | Pre-set rule | the decision rule as registered in `00-design.md` before the data existed |
