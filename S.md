@@ -3,11 +3,9 @@
 | | |
 |---|---|
 | Status | complete for `cr` and `dd`; the `ned` arm stopped (3 usable fits of 23, no merged table) |
-| When | trees and fits 2026-09-19 (file times of `results/S/*/fits.csv` and `manuscript/tables/S-summary.csv`) |
-| Where | whitebox, 28 workers sharing the host (supplement); the build audit's launch records place S on both whitebox `edprop` and Studio `edprop` |
-| Package build | the `edprop` libraries (whitebox `64edf63`, Studio `a87de1c` in the 2026-10-02 build audit, which found them identical to a clean build except for the `ned` thinning random stream; S's `cr` and `dd` arms do not use that proposal) |
-| Driver / analysis | [sim/S-samplesize.R](https://whitebox.tailf2ef50.ts.net:3000/pancho/emphasis-paper/src/branch/main/sim/S-samplesize.R), [sim/S-analyse.R](https://whitebox.tailf2ef50.ts.net:3000/pancho/emphasis-paper/src/branch/main/sim/S-analyse.R); figures [sim/figures-study.R](https://whitebox.tailf2ef50.ts.net:3000/pancho/emphasis-paper/src/branch/main/sim/figures-study.R) |
-| Data | `results/S/cr/fits.csv` (360 rows), `results/S/dd/fits.csv` (125 rows), summary [manuscript/tables/S-summary.csv](https://whitebox.tailf2ef50.ts.net:3000/pancho/emphasis-paper/src/branch/main/manuscript/tables/S-summary.csv); `results/S/ned/jobs/` (23 files) |
+| Package build | `64edf63` and `a87de1c` (the two builds in the 2026-10-02 build audit, which found them identical to a clean build except for the `ned` thinning random stream; S's `cr` and `dd` arms do not use that proposal) |
+| Driver / analysis | `sim/S-samplesize.R`, `sim/S-analyse.R`; figures `sim/figures-study.R` |
+| Data | `results/S/cr/fits.csv` (360 rows), `results/S/dd/fits.csv` (125 rows), summary `manuscript/tables/S-summary.csv`; `results/S/ned/jobs/` (23 files) |
 
 ## Question
 [E1](E1) checks MCEM against the exact MLE only up to 100 tips. S holds the generating parameters fixed and changes only the amount of data, 25 to 800 tips, so that the curve is a statement about sample size: how close MCEM gets to the exact estimate of the same tree, how close both get to the generating value, and at what size each reaches a usable accuracy. Its `ned` arm, which failed at 200 tips and above, is what led to the feasibility map [E7](E7); its `cr` fits ending on the clock at 800 tips led to [E9](E9).

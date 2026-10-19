@@ -123,7 +123,7 @@ How well each model's parameters are estimated, and from how many tips, with the
 |---|---|---|---|
 | [E44](E44) | on complete trees, is the likelihood the simulator's, for every model? | complete | yes once the D likelihood holds D constant between events (emphasis `4e0b9dd`; before it `d` returned $\beta_D$ at 0.70 and 1.46); raw ED has no mismatch but a per-tree $\beta_0$-$\beta_{ED}$ ridge |
 | [E43](E43) | the survival factor of each model: exact or a validated emulator | emulators trained; references 80% done | exact `cr`/`dd` survival functions match simulation within 1 SE |
-| [E45](E45) | `cr` and `dd` under the conditioned likelihood, against the exact estimate, 25-800 tips | running on the Studio, 643 of 1720 fits at 2026-10-19 | conditioned MCEM reaches the exact maximum in every finished cell; $\lambda$ reliable from 25 tips, $\mu$ not up to 100 |
+| [E45](E45) | `cr` and `dd` under the conditioned likelihood, against the exact estimate, 25-800 tips | running, 643 of 1720 fits at 2026-10-19 | conditioned MCEM reaches the exact maximum in every finished cell; $\lambda$ reliable from 25 tips, $\mu$ not up to 100 |
 
 ## Chronology
 

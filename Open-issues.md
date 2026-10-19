@@ -79,7 +79,7 @@ gives the evidence. In every disagreement below, the experiment pages follow the
 | [E42](E42) | `00-design.md` | at E40's estimates where $\rho$ < 1, the exact log-likelihood 0.01-0.17 above the reported one | the reported value is 0.01-0.17 above the exact one (reported minus exact positive) |
 
 Also: [E35](E35) (b) has finished ($\rho$ 0.82, 0.92, 1.00, 40 jobs each, last 2026-10-14 19:23) and is read
-by [sim/E35b-analysis.R](https://whitebox.tailf2ef50.ts.net:3000/pancho/emphasis-paper/src/branch/main/sim/E35b-analysis.R) with its README row; [E37](E37)'s `dd` fits equal E30's to every
+by `sim/E35b-analysis.R` with its README row; [E37](E37)'s `dd` fits equal E30's to every
 digit on the returned trees, so only the `nd` fit changes there.
 
 ## Not recorded

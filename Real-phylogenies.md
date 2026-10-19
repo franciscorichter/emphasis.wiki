@@ -20,7 +20,7 @@ checks come from [E42](E42) (the exact `cr` and `dd` maximum on the 75 trees fin
 E40's capped and edge fits on the 16 smallest trees, all 135 pilot jobs written; closed at the
 pilot). The tables
 behind every figure were regenerated from the fits by `sim/E40-report.R` over the 170 trees
-(`results/E40/report/`); the figures are drawn by `~/Code/wiki-figs/real/figs.R` on whitebox
+(`results/E40/report/`); the figures are drawn by `wiki-figs/real/figs.R`
 (`routes.R` for the ladder-against-path figure, from `results/E40/fits.csv` and `paths.csv`).
 
 ## The trees
@@ -297,7 +297,7 @@ not enough for the lineage-level rungs on the larger trees.
 
 ## Where the data are
 
-- `~/Code/emphasis-e40/results/E40/` on whitebox: `candidates.csv` (the 175 trees: set, class,
+- `results/E40/`: `candidates.csv` (the 175 trees: set, class,
   tips, $\rho$, crown age), `pairs.csv` (the 30 pairs), `trees/` (the newick files),
   `fits/fit-<id>.rds` (the full fit of each tree: `ladder$fits[[model]]` with `pars`, `loglik`,
   `AIC`, `stop_reason`, `iterations` and the per-iteration `details$mcem` trace; `ladder$comparison`;
@@ -307,19 +307,19 @@ not enough for the lineage-level rungs on the larger trees.
   each covariate), `fits.csv` (per fit: stop reason, iterations, final ESS, log-likelihood),
   `coefficients.csv` (per fit and covariate: the factor per sd, read flag, edge flag),
   `edges.csv`, `slot-check.csv`.
-- `~/Code/emphasis-e40/results/E40/paths.csv` (680 rows, 4 per tree: `which` = `observed` or
+- `results/E40/paths.csv` (680 rows, 4 per tree: `which` = `observed` or
   `augmented`, `rate`, the path's `entry_order`, its `bic_set` and `aic_set`, the coefficients at
   the BIC minimum, `n_events` (weighted on the draws) and, on the draws only, the `ess` of the
   3000 weights; an empty set is written `""`, or `NA` on the 9 trees whose four rows are all
   empty) — the ladder-against-path figure.
-- `~/Code/emphasis-e40/results/E42/exact.csv`: per tree and model, the exact and the E40
+- `results/E42/exact.csv`: per tree and model, the exact and the E40
   estimate, the deficit `dl`, `valid`, `on_box`.
-- `~/Code/emphasis-e40/results/E41/exact-cr.csv` (per tree: exact `cr` $\hat\lambda$, $\hat\mu$,
+- `results/E41/exact-cr.csv` (per tree: exact `cr` $\hat\lambda$, $\hat\mu$,
   LR(0)) and `results/E41/jobs/<tree>__<model>__<arm>.csv` (the continued fits).
 - The paper repository: `results/E39/per-tree.csv` and `shape.csv` (the within-tree correlations
   and Colless of the 47 families), `results/E26merged/families.csv` and `results/E28/compare.csv`
   (the 47-family analysis of record).
-- The figures and their scripts: `~/Code/wiki-figs/real/` on whitebox (`figs.R`, `routes.R` for
+- The figures and their scripts: `wiki-figs/real/` (`figs.R`, `routes.R` for
   the ladder-against-path figure, `out/`, `out/numbers.txt` and `out/routes-numbers.txt` with
   every number quoted here).
 

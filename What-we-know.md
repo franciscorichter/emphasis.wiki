@@ -215,7 +215,7 @@ factor falls (-0.57 over 145 read `ned` fits) ([Real phylogenies](Real-phylogeni
 - [E40](E40): closed at 170 of 175 (five hung fits stopped by hand); the pairs rule fails (same choice on 10 of 29 pairs, rule 70%), so the class-tree clades are reported and not read; see [Real phylogenies](Real-phylogenies).
 - [E41](E41): closed at the 16-tree pilot (neither rule triggers; the box stays); the 154 trees beyond it are not run (decided 2026-10-19).
 - [E43](E43): emulators trained; the Monte Carlo reference in its third round of chunks.
-- [E45](E45): 643 of 1720 fits (about 60 a day); the `cr` cells of 200 tips and more and every `dd` cell are still running; the `dd` cells move to whitebox once E43's reference finishes (decided 2026-10-19).
+- [E45](E45): 643 of 1720 fits (about 60 a day); the `cr` cells of 200 tips and more and every `dd` cell are still running; the `dd` cells move to E43's host once its reference finishes (decided 2026-10-19).
 - [E36](E36) (b) was not rerun after the emulator fix `d3dee92`.
 
 **Questions the pages name and no experiment answers:**

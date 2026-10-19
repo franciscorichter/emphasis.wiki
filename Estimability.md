@@ -13,10 +13,10 @@ the board below links them and is updated as results come in.
 |---|---|---|---|---|
 | 0.1 | D defined one way in likelihood and simulator | — | **done**: emphasis `4e0b9dd` | D constant between events in the likelihood |
 | 0.2 | complete trees: the likelihood is the simulator's, for every model | [E44](E44) | done | `d`/`nd` fixed by the D change; raw `ed` has no mismatch but a $\beta_0$-$\beta_{ED}$ ridge per tree; `cr`, `dd`, `edc`, `nedc` pass |
-| 0.3 | the conditioning factor: exact where possible, emulator validated elsewhere | [E43](E43) | exact `cr`/`dd` functions done and checked against simulation; emulators trained 2026-10-17; the Monte Carlo reference **running** on whitebox since 2026-10-17 (1287 of 1600 points at 2026-10-18) | the exact functions match simulation of $10^5$ clades within 1 SE (`cr` $\log P$ -1.7222 against -1.7252, `dd` -1.9920 against -1.9993) |
+| 0.3 | the conditioning factor: exact where possible, emulator validated elsewhere | [E43](E43) | exact `cr`/`dd` functions done and checked against simulation; emulators trained 2026-10-17; the Monte Carlo reference **running** since 2026-10-17 (1287 of 1600 points at 2026-10-18) | the exact functions match simulation of $10^5$ clades within 1 SE (`cr` $\log P$ -1.7222 against -1.7252, `dd` -1.9920 against -1.9993) |
 | 0.4 | simulations conditioned on survival only | [E43](E43) (a) | **done**: every generator calibrated to the median surviving size, no window | targets some generators cannot reach are listed in E43's amendment |
-| 0.5 | fits that finish, in boxes that do not bind | [E41](E41) | **pilot read** (16 trees): the edge binds on 4 of 63 edge fits, the parsimonious choice unchanged on 16 of 16; the box stays | `nd` and `nk` do not meet the stopping rule within 1000 iterations on any of 32 fits (ESS 123 and 272 of 2400): sampler-limited on real trees, so E46 budgets draws, not iterations, for them |
-| 1 | `cr` and `dd`: conditioned MCEM against the exact conditioned MLE, 25-800 tips | [E45](E45) | **running** on the Studio since 2026-10-16 (643 of 1720 fits at 2026-10-19, about 60 a day; the `dd` cells move to whitebox once E43's reference finishes) | `cr` 25-100 tips: MCEM at the exact maximum in every cell (median deficit -0.002 to -0.014); $\lambda$ reliable from 25 tips (0.40: from 100); $\mu$ not reliable up to 100 tips |
+| 0.5 | fits that finish, in boxes that do not bind | [E41](E41) | **closed at the pilot** (16 trees, 2026-10-19; the 154 trees beyond it are not run): the edge binds on 4 of 63 edge fits, the parsimonious choice unchanged on 16 of 16; the box stays | `nd` and `nk` do not meet the stopping rule within 1000 iterations on any of 32 fits (ESS 123 and 272 of 2400): sampler-limited on real trees, so E46 budgets draws, not iterations, for them |
+| 1 | `cr` and `dd`: conditioned MCEM against the exact conditioned MLE, 25-800 tips | [E45](E45) | **running** since 2026-10-16 (643 of 1720 fits at 2026-10-19, about 60 a day; the `dd` cells move to E43's host once its reference finishes) | `cr` 25-100 tips: MCEM at the exact maximum in every cell (median deficit -0.002 to -0.014); $\lambda$ reliable from 25 tips (0.40: from 100); $\mu$ not reliable up to 100 tips |
 | 2 | the eight lineage-level models: accuracy by size, turnover and effect | E46 | planned | |
 | 3 | (later) model choice with the conditioned ladder | E47 | not yet designed | |
 
@@ -104,8 +104,7 @@ in [0.8, 1.25], the central 80% of ratios lies within [0.5, 2], and the 95% inte
 generating value on ≥ 90% of trees. The answer is, per model, parameter and turnover, the
 smallest size from which the parameter is reliable.
 
-Cost: `cr` fits are seconds; `dd` exact maximisation minutes to an hour at 400 tips. About a day
-on whitebox.
+Cost: `cr` fits are seconds; `dd` exact maximisation minutes to an hour at 400 tips. About a day.
 
 ## Phase 2 — the eight lineage-level models (E46)
 
@@ -130,7 +129,7 @@ size).
 
 Cost: 8 models x 4 sizes x 2 turnovers x 2 signs x 30 trees ≈ 3800 fits, fewer once the 400-tip
 cells are restricted. From [E40](E40) and [E29](E29): a lineage-level fit takes about 15 minutes
-at 60 tips and 1-4 hours at 200. Estimate: 5-8 days on whitebox, run size by size so the curves
+at 60 tips and 1-4 hours at 200. Estimate: 5-8 days, run size by size so the curves
 fill in from the small end.
 
 ## Phase 3 — model choice (E47, later)
@@ -141,9 +140,8 @@ trees and on null trees, read by the parsimony rule. Designed after Phase 2.
 ## Order and dependencies
 
 0.1 (decision) → 0.2 (minutes) → 0.3 (a day) and 0.4 (calibration, hours) → Phase 1 (a day) →
-Phase 2 (5-8 days, size by size). Phase 0 ran on whitebox ([E44](E44), [E43](E43)) while
-[E40](E40) finished; Phase 1 ([E45](E45)) runs on the Studio, which [E37](E37) released on
-2026-10-15.
+Phase 2 (5-8 days, size by size). Phase 0 ran ([E44](E44), [E43](E43)) while [E40](E40)
+finished; Phase 1 ([E45](E45)) runs on the workers [E37](E37) released on 2026-10-15.
 
 ## What each result page will add
 
